@@ -130,8 +130,7 @@ Banking-Complaint-Classification/
 ├── complaints_processed.csv
 ├── message_diversion.pkl
 ├── README.md
-│
-└── requirements.txt
+└── image.png
 ```
 
 *Note: The dataset and trained model files should be included only if their redistribution and size permit it.*
