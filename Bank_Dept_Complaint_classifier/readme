@@ -1,0 +1,190 @@
+# Banking Complaint Classification Using NLP and Machine Learning
+
+## Project Overview
+
+This project focuses on automatically classifying banking and financial complaints into their respective departments using Natural Language Processing (NLP) and Machine Learning algorithms.
+
+The system takes a customer's complaint as input, processes the text, and predicts the department responsible for handling the complaint.
+
+The objective is to reduce manual complaint classification, improve complaint management, and demonstrate how NLP techniques can solve real-world text classification problems.
+
+## Problem Statement
+
+Financial institutions receive thousands of customer complaints related to credit cards, credit reporting, debt collection, mortgages, and retail banking.
+
+Manually reviewing and categorizing these complaints is time-consuming.
+
+This project develops a machine learning-based solution that automatically identifies the appropriate department based on the complaint description.
+
+## Objectives
+
+- Understand the end-to-end NLP project development workflow.
+- Perform text preprocessing and data cleaning.
+- Convert textual data into numerical representations.
+- Implement and compare multiple classification algorithms.
+- Evaluate model performance using accuracy.
+- Build an interactive complaint prediction interface using Gradio.
+
+## Dataset
+
+**Dataset file:** `complaints_processed.csv`
+
+The dataset contains two primary columns:
+
+| Column | Description |
+|---|---|
+| product | Banking/financial complaint category |
+| narrative | Customer complaint description |
+
+### Target Categories
+
+The project classifies complaints into five categories:
+
+1. Credit Card
+2. Credit Reporting
+3. Debt Collection
+4. Mortgages and Loans
+5. Retail Banking
+
+### Data Preprocessing
+
+- Selected the relevant columns.
+- Identified and removed missing values.
+- Checked and removed duplicate records.
+- Renamed columns for better readability.
+- Encoded categorical target labels using LabelEncoder.
+
+## Project Workflow
+
+1. Data Loading
+2. Exploratory Data Analysis
+3. Data Cleaning
+4. Label Encoding
+5. Train-Test Splitting (80:20)
+6. Text Preprocessing
+7. Text Vectorization using Bag of Words
+8. Model Training
+9. Model Evaluation
+10. Model Serialization using Pickle
+11. Interactive Deployment using Gradio
+
+## NLP Techniques
+
+**Text Vectorization: Bag of Words (CountVectorizer)**
+
+CountVectorizer converts complaint text into numerical feature vectors based on word occurrence.
+
+This allows machine learning algorithms to process textual data.
+
+## Machine Learning Algorithms Implemented
+
+Four classification algorithms were implemented and evaluated:
+
+1. K-Nearest Neighbors (KNN)
+2. Decision Tree Classifier
+3. Logistic Regression
+4. Random Forest Classifier
+
+## Model Performance
+
+The following accuracy scores were obtained from the notebook:
+
+| Algorithm | Accuracy |
+|---|---:|
+| KNN Classifier | 73.10% |
+| Decision Tree | 76.47% |
+| Logistic Regression | 82.97% |
+| Random Forest | 83.94% |
+
+**Best Performing Model:** Random Forest Classifier
+
+Random Forest achieved the highest accuracy among the four implemented algorithms.
+
+## Application Interface
+
+An interactive interface was developed using Gradio.
+
+Users can:
+- Enter a banking or financial complaint.
+- Submit the complaint for prediction.
+- Receive the predicted department.
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Regular Expressions (re)
+- CountVectorizer
+- Pickle
+- Gradio
+- Jupyter Notebook
+
+## Project Structure
+
+```text
+Banking-Complaint-Classification/
+│
+├── Banking.ipynb
+├── complaints_processed.csv
+├── message_diversion.pkl
+├── README.md
+│
+└── requirements.txt
+```
+
+*Note: The dataset and trained model files should be included only if their redistribution and size permit it.*
+
+## How to Run the Project
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd Banking-Complaint-Classification
+```
+
+### 2. Install Dependencies
+
+```bash
+pip install pandas numpy scikit-learn gradio notebook
+```
+
+### 3. Open the Notebook
+
+```bash
+jupyter notebook Banking.ipynb
+```
+
+### 4. Execute the Notebook
+
+Run the cells sequentially to perform preprocessing, train the classification models, evaluate performance, and launch the Gradio interface.
+
+## Key Learnings
+
+Through this project, I gained practical experience in:
+
+- Understanding the end-to-end NLP workflow.
+- Working with real-world textual datasets.
+- Cleaning and preparing unstructured text.
+- Converting text into numerical features.
+- Implementing multiple machine learning classification algorithms.
+- Comparing model performance.
+- Saving trained models using Pickle.
+- Building an interactive ML application using Gradio.
+
+## Future Improvements
+
+- Improve text preprocessing and feature engineering.
+- Experiment with TF-IDF vectorization.
+- Tune hyperparameters to improve model performance.
+- Evaluate models using precision, recall, F1-score, and confusion matrices.
+- Improve model serialization by saving the complete preprocessing and prediction pipeline.
+- Deploy the application on Hugging Face Spaces.
+
+---
+
+**Project Category:** Natural Language Processing | Machine Learning | Multi-class Classification
+
+**Project Status:** Completed (Initial Implementation)
